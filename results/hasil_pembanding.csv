@@ -1,0 +1,11 @@
+popularitas,evaluasi_pada,subset,jumlah,Hits@1,Hits@3,Hits@10,MRR
+pemain_unik,validation,semua,9689,0.0036,0.0089,0.0247,0.0155
+pemain_unik,validation,pasangan_baru,7168,0.0033,0.0075,0.0212,0.0136
+pemain_unik,test,semua,10632,0.0018,0.0052,0.0191,0.012
+pemain_unik,test,pasangan_baru,9012,0.0018,0.0047,0.0181,0.0113
+transfer,validation,semua,9689,0.0023,0.0089,0.0255,0.0149
+transfer,validation,pasangan_baru,7168,0.0013,0.0068,0.0209,0.0122
+transfer,test,semua,10632,0.0011,0.0047,0.0179,0.0116
+transfer,test,pasangan_baru,9012,0.0008,0.0041,0.0158,0.0104
+acak,validation,semua,9689,0.0013,0.0038,0.0126,0.0091
+acak,test,semua,10632,0.0013,0.0038,0.0126,0.0091
